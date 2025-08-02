@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Tô Chegando!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-brand">
+                <i class="fas fa-truck"></i>
+                <span>Tô Chegando!</span>
+            </div>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-home"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ride-request.html">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Nova Viagem</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ride-history.html">
+                        <i class="fas fa-history"></i>
+                        <span>Histórico</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="profile.html">
+                        <i class="fas fa-user"></i>
+                        <span>Perfil</span>
+                    </a>
+                </li>
+                <li>
+  <a href="carteira.html">
+    <i class="fas fa-wallet"></i>
+    <span>Carteira</span>
+  </a>
+</li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-cog"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <a href="index.html" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Meu Perfil</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Avatar">
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">João Silva</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Profile Content -->
+        <div class="profile-content">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-avatar-section">
+                    <div class="profile-avatar-large">
+                        <img src="/placeholder.svg?height=120&width=120" alt="Avatar">
+                        <button class="avatar-edit-btn">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+                    <div class="profile-basic-info">
+                        <h2>João Silva</h2>
+                        <p>Membro desde Janeiro 2023</p>
+                        <div class="profile-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>4.9 (47 avaliações)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <h3>0</h3>
+                        <p>Viagens</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>R$ 0</h3>
+                        <p>Economizado</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>0</h3>
+                        <p>CO₂ Reduzido</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Tabs -->
+            <div class="profile-tabs">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="personal">Dados Pessoais</button>
+                    <button class="tab-btn" data-tab="security">Segurança</button>
+                    <button class="tab-btn" data-tab="preferences">Preferências</button>
+                    <button class="tab-btn" data-tab="payment">Pagamento</button>
+                </div>
+
+                <!-- Personal Info Tab -->
+                <div class="tab-content active" id="personal">
+                    <div class="profile-section">
+                        <h3>Informações Pessoais</h3>
+                        <form class="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">Nome</label>
+                                    <input type="text" id="firstName" value="João">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Sobrenome</label>
+                                    <input type="text" id="lastName" value="Silva">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" value="joao.silva@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Telefone</label>
+                                <input type="tel" id="phone" value="(41) 99999-9999">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="birthdate">Data de Nascimento</label>
+                                <input type="date" id="birthdate" value="1990-05-15">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Endereço Principal</label>
+                                <input type="text" id="address" value="Rua das Flores, 123 - São Paulo, SP">
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Security Tab -->
+                <div class="tab-content" id="security">
+                    <div class="profile-section">
+                        <h3>Segurança da Conta</h3>
+                        
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h4>Senha</h4>
+                                <p>Última alteração: 30 dias atrás</p>
+                            </div>
+                            <button class="btn btn-outline">Alterar Senha</button>
+                        </div>
+                        
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h4>Autenticação de Dois Fatores</h4>
+                                <p>Adicione uma camada extra de segurança</p>
+                            </div>
+                            <button class="btn btn-outline">Configurar</button>
+                        </div>
+                        
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h4>Dispositivos Conectados</h4>
+                                <p>Gerencie os dispositivos que acessam sua conta</p>
+                            </div>
+                            <button class="btn btn-outline">Ver Dispositivos</button>
+                        </div>
+                        
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h4>Histórico de Login</h4>
+                                <p>Veja quando e onde sua conta foi acessada</p>
+                            </div>
+                            <button class="btn btn-outline">Ver Histórico</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preferences Tab -->
+                <div class="tab-content" id="preferences">
+                    <div class="profile-section">
+                        <h3>Preferências</h3>
+                        
+                        <div class="preference-group">
+                            <h4>Notificações</h4>
+                            <div class="preference-item">
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider"></span>
+                                </label>
+                                <div class="preference-info">
+                                    <h5>Notificações Push</h5>
+                                    <p>Receba atualizações sobre suas viagens</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Tab -->
+                <div class="tab-content" id="payment">
+                    <div class="profile-section">
+                        <h3>Métodos de Pagamento</h3>
+                        
+                        <div class="payment-methods">
+                            <div class="payment-method active">
+                                <div class="payment-icon">
+                                    <i class="fab fa-cc-visa"></i>
+                                </div>
+                                <div class="payment-info">
+                                    <h4>Visa •••• 1234</h4>
+                                    <p>Expira em 12/2025</p>
+                                </div>
+                                <div class="payment-actions">
+                                    <button class="btn btn-small btn-outline">Editar</button>
+                                    <button class="btn btn-small btn-outline">Remover</button>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-method">
+                                <div class="payment-icon">
+                                    <i class="fab fa-cc-mastercard"></i>
+                                </div>
+                                <div class="payment-info">
+                                    <h4>Mastercard •••• 5678</h4>
+                                    <p>Expira em 08/2026</p>
+                                </div>
+                                <div class="payment-actions">
+                                    <button class="btn btn-small btn-outline">Editar</button>
+                                    <button class="btn btn-small btn-outline">Remover</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary">
+                            <i class="fas fa-plus"></i>
+                            Adicionar Cartão
+                        </button>
+                        
+                        <div class="payment-history">
+                            <h4>Histórico de Pagamentos</h4>
+                            <div class="payment-history-item">
+                                <div class="payment-date">Hoje, 14:30</div>
+                                <div class="payment-description">Viagem para Shopping Center</div>
+                                <div class="payment-amount">R$ 15,50</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Tab functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.getAttribute('data-tab');
+                
+                // Remove active class from all tabs and contents
+                tabBtns.forEach(b => b.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+                
+                // Add active class to clicked tab and corresponding content
+                btn.classList.add('active');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

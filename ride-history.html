@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico de Viagens - Tô Chegando!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-brand">
+                <i class="fas fa-truck"></i>
+                <span>Tô Chegando!</span>
+            </div>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fas fa-home"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ride-request.html">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Nova Viagem</span>
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="ride-history.html">
+                        <i class="fas fa-history"></i>
+                        <span>Histórico</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="profile.html">
+                        <i class="fas fa-user"></i>
+                        <span>Perfil</span>
+                    </a>
+                </li>
+                <li>
+  <a href="carteira.html">
+    <i class="fas fa-wallet"></i>
+    <span>Carteira</span>
+  </a>
+</li>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-cog"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <a href="index.html" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Histórico de Viagens</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Avatar">
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">João Silva</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- History Content -->
+        <div class="history-content">
+            <!-- Filters -->
+            <div class="history-filters">
+                <div class="filter-group">
+                    <select class="filter-select">
+                        <option>Todos os tipos</option>
+                        <option>Tô Chegando! Go</option>
+                        <option>Tô Chegando! Premium</option>
+                        <option>Tô Chegando! Share</option>
+                        <option>Tô Chegando! Delivery</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <select class="filter-select">
+                        <option>Último mês</option>
+                        <option>Últimos 3 meses</option>
+                        <option>Últimos 6 meses</option>
+                        <option>Este ano</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i>
+                        Exportar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="history-summary">
+                <div class="summary-card">
+                    <div class="summary-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <div class="summary-info">
+                        <h3>0</h3>
+                        <p>Viagens realizadas</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="summary-info">
+                        <h3>R$ 0,0</h3>
+                        <p>Total gasto</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="summary-info">
+                        <h3>0H</h3>
+                        <p>Tempo total</p>
+                    </div>
+                </div>
+                <div class="summary-card">
+                    <div class="summary-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="summary-info">
+                        <h3>0</h3>
+                        <p>Avaliação média</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History List -->
+            <div class="history-list">
+                <div class="history-item">
+                    <div class="history-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="history-details">
+                        <div class="history-header">
+                            <h4>Shopping Center Norte</h4>
+                            <span class="history-price">R$ 0</span>
+                        </div>
+                        <div class="history-route">
+                            <span class="route-from">Rua das Flores, 123</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="history-type">Tô Chegando! Go</span>
+                            <span class="history-status completed">Concluída</span>
+                        </div>
+                    </div>
+                    <div class="history-actions">
+                        <button class="btn btn-small btn-outline">
+                            <i class="fas fa-redo"></i>
+                            Repetir
+                        </button>
+                        <button class="btn btn-small btn-outline">
+                            <i class="fas fa-receipt"></i>
+                            Recibo
+                        </button>
+                    </div>
+                </div>
+
+                    <div class="history-actions">
+                        <button class="btn btn-small btn-outline">
+                            <i class="fas fa-redo"></i>
+                            Repetir
+                        </button>
+                        <button class="btn btn-small btn-outline">
+                            <i class="fas fa-receipt"></i>
+                            Recibo
+                        </button>
+                    </div>
+                </div>
+
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn btn-outline" disabled>
+                    <i class="fas fa-chevron-left"></i>
+                    Anterior
+                </button>
+                <div class="pagination-info">
+                    <span>Página 1 de 5</span>
+                </div>
+                <button class="btn btn-outline">
+                    Próxima
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

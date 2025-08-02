@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Tô Chegando!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-brand">
+                <i class="fas fa-truck"></i>
+                <span>Tô Chegando!</span>
+            </div>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="active">
+                    <a href="dashboard.html">
+                        <i class="fas fa-home"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ride-request.html">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Nova Viagem</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ride-history.html">
+                        <i class="fas fa-history"></i>
+                        <span>Histórico</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="profile.html">
+                        <i class="fas fa-user"></i>
+                        <span>Perfil</span>
+                    </a>
+                </li>
+                <li>
+  <a href="carteira.html">
+    <i class="fas fa-wallet"></i>
+    <span>Carteira</span>
+  </a>
+</li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-cog"></i>
+                        <span>Configurações</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <a href="index.html" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="notifications">
+                    <button class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Avatar">
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">João Silva</span>
+                        <span class="user-role">Passageiro</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h2>Ações Rápidas</h2>
+                <div class="actions-grid">
+                    <a href="ride-request.html" class="action-card primary">
+                        <i class="fas fa-plus-circle"></i>
+                        <h3>Nova Viagem</h3>
+                        <p>Solicite uma viagem agora</p>
+                    </a>
+                    <div class="action-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Agendar Viagem</h3>
+                        <p>Programe para mais tarde</p>
+                    </div>
+                    <div class="action-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Compartilhar Carona</h3>
+                        <p>Economize compartilhando</p>
+                    </div>
+                    <div class="action-card">
+                        <i class="fas fa-box"></i>
+                        <h3>Entrega Rápida</h3>
+                        <p>Envie ou receba encomendas</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Cards -->
+            <section class="stats-section">
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>47</h3>
+                            <p>Viagens este mês</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>R$ 342,50</h3>
+                            <p>Gasto total</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>4.9</h3>
+                            <p>Sua avaliação</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12.5 kg</h3>
+                            <p>CO₂ economizado</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Activity -->
+            <section class="recent-activity">
+                <div class="section-header">
+                    <h2>Atividade Recente</h2>
+                    <a href="ride-history.html" class="view-all">Ver todas</a>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="activity-status completed">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        
+                        <div class="activity-status completed">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        
+                        <div class="activity-status completed">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Promotions -->
+            <section class="promotions">
+                <h2>Promoções para Você</h2>
+                <div class="promo-cards">
+                    <div class="promo-card">
+                        <div class="promo-content">
+                            <h3>20% OFF</h3>
+                            <p>Na sua próxima viagem Premium</p>
+                            <button class="btn btn-small">Usar Agora</button>
+                        </div>
+                        <div class="promo-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="promo-card">
+                        <div class="promo-content">
+                            <h3>Frete Grátis</h3>
+                            <p>Em deliveries acima de R$ 30</p>
+                            <button class="btn btn-small">Aproveitar</button>
+                        </div>
+                        <div class="promo-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

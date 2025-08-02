@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente - Tô Chegando! Colombo-PR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="auth-brand">
+                    <i class="fas fa-truck"></i>
+                    <span>Tô Chegando!</span>
+                </div>
+                <h2>Cadastro de Cliente</h2>
+                <p>Crie sua conta e comece a receber entregas em Colombo-PR</p>
+            </div>
+            
+            <form class="auth-form" id="clientRegisterForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">Nome *</label>
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="firstName" name="firstName" placeholder="Seu nome" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Sobrenome *</label>
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="lastName" name="lastName" placeholder="Seu sobrenome" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail *</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">WhatsApp *</label>
+                    <div class="input-group">
+                        <i class="fab fa-whatsapp"></i>
+                        <input type="tel" id="phone" name="phone" placeholder="(41) 99999-9999" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Endereço Principal em Colombo *</label>
+                    <div class="input-group">
+                        <i class="fas fa-home"></i>
+                        <input type="text" id="address" name="address" placeholder="Rua, número, bairro - Colombo, PR" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="neighborhood">Bairro</label>
+                    <div class="input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select id="neighborhood" name="neighborhood">
+                            <option value="">Selecione seu bairro</option>
+                            <option value="centro">Centro</option>
+                            <option value="jardim-americas">Jardim das Américas</option>
+                            <option value="roca-grande">Roça Grande</option>
+                            <option value="maracana">Maracanã</option>
+                            <option value="osasco">Osasco</option>
+                            <option value="guaraituba">Guaraituba</option>
+                            <option value="palmital">Palmital</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Senha *</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" placeholder="Crie uma senha forte" required>
+                        <button type="button" class="toggle-password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Confirmar Senha *</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirme sua senha" required>
+                    </div>
+                </div>
+
+                <div class="preferences-section">
+                    <h4>Preferências de Entrega</h4>
+                    <div class="preferences-grid">
+                        <label class="preference-option">
+                            <input type="checkbox" name="preferences" value="notifications" checked>
+                            <div class="preference-content">
+                                <i class="fas fa-bell"></i>
+                                <span>Notificações WhatsApp</span>
+                            </div>
+                        </label>
+                        
+                        <label class="preference-option">
+                            <input type="checkbox" name="preferences" value="promotions" checked>
+                            <div class="preference-content">
+                                <i class="fas fa-tag"></i>
+                                <span>Receber promoções</span>
+                            </div>
+                        </label>
+                        
+                        <label class="preference-option">
+                            <input type="checkbox" name="preferences" value="express">
+                            <div class="preference-content">
+                                <i class="fas fa-bolt"></i>
+                                <span>Entregas expressas</span>
+                            </div>
+                        </label>
+                        
+                        <label class="preference-option">
+                            <input type="checkbox" name="preferences" value="scheduled">
+                            <div class="preference-content">
+                                <i class="fas fa-calendar"></i>
+                                <span>Entregas agendadas</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="acceptTerms" required>
+                        <span class="checkmark"></span>
+                        Aceito os <a href="#" target="_blank">Termos de Uso</a> e <a href="#" target="_blank">Política de Privacidade</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full">
+                    <i class="fas fa-user-plus"></i>
+                    Criar Conta de Cliente
+                </button>
+                
+                <div class="divider">
+                    <span>ou</span>
+                </div>
+                
+                <div class="social-login">
+                    <button type="button" class="btn btn-social btn-google">
+                        <i class="fab fa-google"></i>
+                        Continuar com Google
+                    </button>
+                    <button type="button" class="btn btn-social btn-facebook">
+                        <i class="fab fa-facebook"></i>
+                        Continuar com Facebook
+                    </button>
+                </div>
+                
+                <div class="auth-footer">
+                    <p>Já tem uma conta? <a href="login.html">Faça login</a></p>
+                    <p>Quer ser um entregador? <a href="register-driver.html">Cadastre-se aqui</a></p>
+                </div>
+            </form>
+        </div>
+        
+        <div class="auth-image">
+            <div class="auth-image-content">
+                <h3>Bem-vindo ao Tô Chegando!</h3>
+                <p>Entregas rápidas em Colombo-PR</p>
+                <div class="client-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Entrega em até 30 minutos</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Entregas 100% seguras</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>Rastreamento em tempo real</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Múltiplas formas de pagamento</span>
+                    </div>
+                </div>
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+        </div>
+    </div>
+    
+    <a href="index.html" class="back-home">
+        <i class="fas fa-arrow-left"></i>
+        Voltar ao início
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('clientRegisterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+            if (password !== confirmPassword) {
+                alert('As senhas não coincidem');
+                return;
+            }
+            
+            if (password.length < 6) {
+                alert('A senha deve ter pelo menos 6 caracteres');
+                return;
+            }
+            
+            // Simular criação de conta
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Criando conta...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert('Conta criada com sucesso! Bem-vindo ao Tô Chegando!');
+                window.location.href = 'dashboard.html';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
